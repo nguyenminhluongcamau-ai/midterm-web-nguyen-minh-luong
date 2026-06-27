@@ -1,0 +1,175 @@
+/* Cuộn mượt khi bấm menu */
+html{
+    scroll-behavior:smooth;
+}
+
+/* Thiết lập chung */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    line-height:1.6;
+}
+
+/* Navbar */
+.navbar{
+    background:#4E342E;
+}
+
+.navbar-brand{
+    font-size:28px;
+    font-weight:bold;
+}
+
+.nav-link{
+    color:white !important;
+    margin-left:15px;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:#FFC107 !important;
+}
+
+/* Hero */
+.hero{
+    background:#6D4C41;
+    color:white;
+    padding:120px 0 80px;
+}
+
+.hero h1{
+    font-size:48px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:25px;
+}
+
+.hero img{
+    border-radius:15px;
+}
+
+/* Button */
+.btn-warning{
+    background:#D4A017;
+    border:none;
+    color:white;
+}
+
+.btn-warning:hover{
+    background:#B8860B;
+    color:white;
+}
+
+/* Tiêu đề */
+section h2{
+    color:#5D4037;
+    font-weight:bold;
+}
+
+/* Card */
+.card{
+    border:none;
+    border-radius:10px;
+    overflow:hidden;
+    transition:.3s;
+    box-shadow:0 0 15px rgba(0,0,0,.15);
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    height:230px;
+    object-fit:cover;
+}
+
+.card-body{
+    text-align:center;
+}
+
+/* Carousel */
+.carousel img{
+    height:500px;
+    object-fit:cover;
+}
+
+/* Giới thiệu */
+.about{
+    background:#F5F5F5;
+    padding:70px 20px;
+    text-align:center;
+}
+
+.about p{
+    max-width:800px;
+    margin:auto;
+    font-size:18px;
+}
+
+/* Footer */
+footer{
+    background:#3E2723;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+footer h3{
+    margin-bottom:15px;
+}
+
+footer p{
+    margin:6px 0;
+}
+
+/* Modal */
+.modal-header{
+    background:#6D4C41;
+    color:white;
+}
+
+.modal-footer{
+    background:#f8f9fa;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+.hero{
+    padding:90px 20px;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:34px;
+}
+
+.hero p{
+    font-size:17px;
+}
+
+.hero img{
+    margin-top:30px;
+}
+
+.carousel img{
+    height:250px;
+}
+
+.card{
+    margin-bottom:20px;
+}
+
+.navbar-brand{
+    font-size:22px;
+}
+
+footer{
+    font-size:14px;
+}
+
+}

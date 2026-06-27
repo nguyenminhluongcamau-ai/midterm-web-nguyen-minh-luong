@@ -1,0 +1,293 @@
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#eef2f7;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    transition:.4s;
+}
+
+/* Card */
+
+.profile-card{
+
+    width:360px;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+
+    transition:.4s;
+
+    animation:fadeIn 1s ease;
+
+}
+
+/* Hover */
+
+.profile-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 35px rgba(0,0,0,.3);
+
+}
+
+/* Animation */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(50px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* Avatar */
+
+.avatar{
+
+    width:150px;
+
+    height:150px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:5px solid #0d6efd;
+
+    margin-bottom:20px;
+
+}
+
+.job-title{
+
+    color:#0d6efd;
+
+    margin:10px 0;
+
+    font-weight:bold;
+
+}
+
+.description{
+
+    color:#666;
+
+    margin:20px 0;
+
+    line-height:1.6;
+
+}
+
+/* Skills */
+
+.skill-list{
+
+    list-style:none;
+
+    margin:20px 0;
+
+}
+
+.skill-list li{
+
+    background:#f2f2f2;
+
+    padding:10px;
+
+    margin:8px 0;
+
+    border-radius:8px;
+
+}
+
+/* Social */
+
+.social-links{
+
+    margin:20px 0;
+
+}
+
+.social-links a{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    padding:10px 18px;
+
+    margin:5px;
+
+    background:#0d6efd;
+
+    color:white;
+
+    border-radius:8px;
+
+    transition:.3s;
+
+}
+
+.social-links a:hover{
+
+    background:#084298;
+
+}
+
+/* Button */
+
+button{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-top:10px;
+
+    border:none;
+
+    border-radius:8px;
+
+    color:white;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#themeBtn{
+
+    background:#198754;
+
+}
+
+#themeBtn:hover{
+
+    background:#146c43;
+
+}
+
+#introBtn{
+
+    background:#fd7e14;
+
+}
+
+#introBtn:hover{
+
+    background:#d65a00;
+
+}
+
+/* Dark Mode */
+
+.dark-mode{
+
+    background:#222;
+
+}
+
+.dark-mode .profile-card{
+
+    background:#333;
+
+    color:white;
+
+}
+
+.dark-mode .description{
+
+    color:#ddd;
+
+}
+
+.dark-mode .skill-list li{
+
+    background:#555;
+
+}
+
+.dark-mode .social-links a{
+
+    background:#0d6efd;
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .profile-card{
+
+        width:90%;
+
+        padding:20px;
+
+    }
+
+    .avatar{
+
+        width:120px;
+
+        height:120px;
+
+    }
+
+    h1{
+
+        font-size:24px;
+
+    }
+
+    .job-title{
+
+        font-size:18px;
+
+    }
+
+    .social-links a{
+
+        display:block;
+
+        margin:10px auto;
+
+    }
+
+    button{
+
+        width:100%;
+
+    }
+
+}

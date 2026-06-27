@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danh sách sách</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>DANH SÁCH SÁCH</h1>
+
+        <div class="toolbar">
+
+            <input type="text" id="searchInput"
+                placeholder="Nhập tên sách cần tìm...">
+
+            <select id="categoryFilter">
+
+                <option value="all">Tất cả thể loại</option>
+
+                <option value="CNTT">CNTT</option>
+
+                <option value="Kỹ năng">Kỹ năng</option>
+
+                <option value="Truyện">Truyện</option>
+
+                <option value="Giáo trình">Giáo trình</option>
+
+            </select>
+
+        </div>
+
+        <div id="bookList" class="book-list">
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
